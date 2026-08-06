@@ -1,0 +1,219 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    background-color: white;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(108, 5, 108);
+    padding: 20px;
+}
+nav ul{
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    font-size: 23px;
+    margin-right: 50px;
+    color: white;
+    text-shadow: 0px 10px 5px grey;
+}
+nav ul li:hover{
+    transform: translateY(-10px);
+}
+nav h1{
+    color: white;
+    font-size: 40px;
+    text-shadow: 0px 10px 5px grey;
+}
+.container{
+    border-radius: 50px;
+    min-height: 85vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 10px;
+}
+.hero{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    height: 80vh;
+    padding-left: 80px;
+}
+.hero h1{
+    font-size: 45px;
+    text-shadow: 3px 4px 8px rgba(0,0,0,0.5);
+    margin-bottom: 5px;
+}
+.hero p{
+    font-size: 25px;
+    text-shadow: 3px 4px 8px rgba(0,0,0,0.5);
+    width: 600px;
+    text-indent: 40px;
+    text-align: justify;
+}
+div button{
+    padding: 10px;
+    justify-content: space-between;
+    background-color: rgb(108, 5, 108);
+    border-radius: 20px;
+    color: white;
+    margin-top: 15px;
+    margin-left: 110px;
+    font-size: 15px;
+}
+.photo{
+    width: 500px;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 50px;
+    margin-right: 150px;
+    box-shadow: -50px 0px 45px rgba(0,0,0,0.4);
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+html{
+    scroll-behavior: smooth;
+}
+.sk{
+    text-align: center;
+    padding: 40px;
+    text-shadow: 3px 4px 8px rgba(0,0,0,0.5);
+    color: rgb(108, 5, 108);
+}
+.container_1{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.child{
+    width: 250px;
+    border: 2px solid  rgb(108, 5, 108);
+    border-radius: 10px;
+    padding: 20px;
+}
+.child:hover{
+    transform: translateY(-10px);
+}
+div ul li{
+    font-size: 20px;
+}
+.Child_1{
+    width: 200vh;
+    border: 2px solid  rgb(108, 5, 108);
+    border-radius: 10px;
+    padding: 20px;
+    margin-left: 30px;
+}
+.Child_1:hover{
+    transform: translateY(-10px);
+}
+.Container_4 p{
+    font-size: 22px;
+    text-indent: 70px;
+    text-align: justify;
+    padding: 10px;
+}
+.btn{
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: purple;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    margin-top: 20px;
+    margin-left: 80px;
+}
+.btn:hover{
+    background-color: rgb(140, 0, 140);
+    transform: translateY(-5px);
+}
+footer{
+    margin-top: 10px;
+    padding: 30px;
+    background-color: rgb(108, 5, 108);
+    color: white;
+    text-align: center;
+    font-size: 25px;
+}
+@media(max-width :600px) {
+    .menu-btn{
+        display: block;
+        font-size: 28px;
+        color: white;
+        cursor: pointer;   
+    }
+    nav ul{
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        text-align: center;
+        background: rgb(108,5,108);
+    }
+    #menu:checked ~ ul{
+        display: flex;
+    }
+    .menu-btn .fa-xmark{
+    display: none;
+    }
+    nav{
+        flex-direction: column;
+        padding: 15px;
+    }
+    nav ul{
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+        margin : 20px 0 0;
+    }
+    .container{
+        flex-direction: column-reverse;
+        justify-content: center;
+        text-align: center;
+    }
+    .hero{
+        text-align: center;
+        padding-left: 0px;
+        height: auto;
+    }
+    .hero h1{
+        font-size: 32px;
+    }
+    .hero p{
+        text-indent: 50px;
+        font-size: 18px;
+        width: 450px;
+        /* text-align: center; */
+        text-align: justify;
+    }
+    .photo{
+        width: 250px;
+        height: 250px;
+        margin: 20px 0;
+    }
+    .btn{
+        margin-left: 50px
+        ;
+    }
+    .Child_1{
+        width: 90%;
+        margin: 10px auto;
+    }
+}
+#menu{
+    display: none;
+}
+.menu-btn{
+    display: none;
+    cursor: pointer;
+    font-size: 20px;
+    color: white;
+}
