@@ -144,12 +144,32 @@ footer{
     text-align: center;
     font-size: 25px;
 }
+#menu{
+    display: none;
+}
+.menu-btn{
+    display: none;
+    cursor: pointer;
+    font-size: 20px;
+    color: white;
+}
 @media(max-width :600px) {
+     nav{
+        flex-direction: row;
+        padding: 15px 20px;
+        position: relative;
+    }
+    nav h1{
+        font-size: 28px;
+    }
     .menu-btn{
         display: block;
         font-size: 28px;
         color: white;
         cursor: pointer;   
+    }
+    .menu-btn .fa-xmark {
+        display: none;
     }
     nav ul{
         display: none;
@@ -157,27 +177,31 @@ footer{
         flex-direction: column;
         text-align: center;
         background: rgb(108,5,108);
-    }
-    #menu:checked ~ ul{
-        display: flex;
-    }
-    .menu-btn .fa-xmark{
-    display: none;
-    }
-    nav{
-        flex-direction: column;
-        padding: 15px;
-    }
-    nav ul{
-        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0px;
         gap: 15px;
         text-align: center;
-        margin : 20px 0 0;
+        padding: 20px 0px;
+        margin: 0px;
+    }
+    #menu:checked + .menu-btn + ul{
+        display: flex;
+    }
+    #menu:checked +.menu-btn .fa-bars{
+        display: none;
+    }
+    #menu:checked +.menu-btn .fa-xmark{
+        display: block;
     }
     .container{
         flex-direction: column-reverse;
         justify-content: center;
         text-align: center;
+    }
+    .container h1{
+    text-align: center;
+    margin-left: 50px;
     }
     .hero{
         text-align: center;
@@ -190,7 +214,7 @@ footer{
     .hero p{
         text-indent: 50px;
         font-size: 18px;
-        width: 450px;
+        width: 90%;
         /* text-align: center; */
         text-align: justify;
     }
@@ -207,13 +231,4 @@ footer{
         width: 90%;
         margin: 10px auto;
     }
-}
-#menu{
-    display: none;
-}
-.menu-btn{
-    display: none;
-    cursor: pointer;
-    font-size: 20px;
-    color: white;
 }
